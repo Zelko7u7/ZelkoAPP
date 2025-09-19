@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Calculadora IMC</string>
+
+    <!-- Splash -->
+    <string name="titulo_splash">Calculadora de IMC</string>
+
+    <!-- MainActivity -->
+    <string name="usuario_label">Usuario: %1$s</string>
+    <string name="usuario_generico">Usuario</string>
+    <string name="usuario_desconocido">Desconocido</string>
+    <string name="peso">Peso (kg)</string>
+    <string name="altura">Altura (m)</string>
+    <string name="calcular_imc">Calcular IMC</string>
+    <string name="resultado">Resultado</string>
+    <string name="ver_historial">Ver historial</string>
+    <string name="cambiar_usuario">Cambiar usuario</string>
+    <string name="error_valores_invalidos">Ingrese valores válidos y asegúrese de tener usuario</string>
+    <string name="resultado_imc">IMC: %.2f (%s)</string>
+    <string name="imc_guardado">IMC guardado para %1$s</string>
+    <string name="error_interno">Error interno</string>
+    <string name="debe_seleccionar_usuario">Debe seleccionar un usuario</string>
+
+    <!-- Categorías IMC -->
+    <string name="categoria_delgado">Delgado</string>
+    <string name="categoria_normal">Normal</string>
+    <string name="categoria_sobrepeso">Sobrepeso</string>
+    <string name="categoria_obesidad">Obesidad</string>
+
+    <!-- NameActivity -->
+    <string name="usuario_actual_label">Usuario actual:</string>
+    <string name="usuario_actual_con_nombre">Usuario actual: %1$s</string>
+    <string name="ingrese_su_nombre">Ingrese su nombre</string> <!-- hint EditText -->
+    <string name="ingrese_un_nombre">Ingrese un nombre</string> <!-- Toast validación -->
+    <string name="guardar_nombre">Guardar nombre</string>
+    <string name="error_guardar">Error al guardar</string>
+
+    <!-- HistoryActivity -->
+    <string name="historial_de">Historial de: %1$s</string>
+    <string name="no_hay_historial">No hay historial para %1$s</string>
+    <string name="volver">Volver</string>
+
+
+</resources>
+

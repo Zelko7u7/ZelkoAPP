@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Calculateur IMC</string>
+
+    <!-- Splash -->
+    <string name="titulo_splash">Calculateur d´IMC</string>
+
+    <!-- MainActivity -->
+    <string name="usuario_label">Utilisateur : %1$s</string>
+    <string name="usuario_generico">Utilisateur</string>
+    <string name="usuario_desconocido">Inconnu</string>
+    <string name="peso">Poids (kg)</string>
+    <string name="altura">Taille (m)</string>
+    <string name="calcular_imc">Calculer IMC</string>
+    <string name="resultado">Résultat</string>
+    <string name="ver_historial">Voir l´historique</string>
+    <string name="cambiar_usuario">Changer d´utilisateur</string>
+    <string name="error_valores_invalidos">Entrez des valeurs valides et assurez-vous q´un utilisateur est sélectionné</string>
+    <string name="resultado_imc">IMC : %.2f (%s)</string>
+    <string name="imc_guardado">IMC enregistré pour %1$s</string>
+    <string name="error_interno">Erreur interne</string>
+    <string name="debe_seleccionar_usuario">Vous devez sélectionner un utilisateur</string>
+
+    <!-- BMI Categories -->
+    <string name="categoria_delgado">Maigreur</string>
+    <string name="categoria_normal">Normal</string>
+    <string name="categoria_sobrepeso">Surpoids</string>
+    <string name="categoria_obesidad">Obésité</string>
+
+    <!-- NameActivity -->
+    <string name="usuario_actual_label">Utilisateur actuel :</string>
+    <string name="usuario_actual_con_nombre">Utilisateur actuel : %1$s</string>
+    <string name="ingrese_su_nombre">Entrez votre nom</string>
+    <string name="ingrese_un_nombre">Veuillez entrer un nom</string>
+    <string name="guardar_nombre">Enregistrer le nom</string>
+    <string name="error_guardar">Erreur lors de l´enregistrement</string>
+
+    <!-- HistoryActivity -->
+    <string name="historial_de">Historique de : %1$s</string>
+    <string name="no_hay_historial">Aucun historique pour %1$s</string>
+    <string name="volver">Retour</string>
+
+
+</resources>

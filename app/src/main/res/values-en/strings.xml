@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+
+    <!-- Splash -->
+    <string name="titulo_splash">BMI Calculator</string>
+
+    <!-- MainActivity -->
+    <string name="usuario_label">User: %1$s</string>
+    <string name="usuario_generico">User</string>
+    <string name="usuario_desconocido">Unknown</string>
+    <string name="peso">Weight (kg)</string>
+    <string name="altura">Height (m)</string>
+    <string name="calcular_imc">Calculate BMI</string>
+    <string name="resultado">Result</string>
+    <string name="ver_historial">View history</string>
+    <string name="cambiar_usuario">Change user</string>
+    <string name="error_valores_invalidos">Enter valid values and make sure a user is selected</string>
+    <string name="resultado_imc">BMI: %.2f (%s)</string>
+    <string name="imc_guardado">BMI saved for %1$s</string>
+    <string name="error_interno">Internal error</string>
+    <string name="debe_seleccionar_usuario">You must select a user</string>
+
+    <!-- BMI Categories -->
+    <string name="categoria_delgado">Underweight</string>
+    <string name="categoria_normal">Normal</string>
+    <string name="categoria_sobrepeso">Overweight</string>
+    <string name="categoria_obesidad">Obesity</string>
+
+    <!-- NameActivity -->
+    <string name="usuario_actual_label">Current user:</string>
+    <string name="usuario_actual_con_nombre">Current user: %1$s</string>
+    <string name="ingrese_su_nombre">Enter your name</string>
+    <string name="ingrese_un_nombre">Please enter a name</string>
+    <string name="guardar_nombre">Save name</string>
+    <string name="error_guardar">Error saving</string>
+
+    <!-- HistoryActivity -->
+    <string name="historial_de">History of: %1$s</string>
+    <string name="no_hay_historial">No history found for %1$s</string>
+    <string name="volver">Back</string>
+
+
+</resources>

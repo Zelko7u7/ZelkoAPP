@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/purple_500">
+
+    <!-- Imagen arriba -->
+    <ImageView
+        android:id="@+id/imageViewUsuario"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/usuario"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Nombre de usuario actual -->
+    <TextView
+        android:id="@+id/textViewUsuarioActual"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/usuario_actual_label"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- EditText para ingresar nombre -->
+    <EditText
+        android:id="@+id/editTextName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/ingrese_su_nombre"
+        android:inputType="textPersonName"
+        android:padding="12dp"
+        android:background="@color/editTextBackground"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Botón guardar -->
+    <Button
+        android:id="@+id/buttonGuardar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/guardar_nombre"
+        android:textColor="@color/white"
+        android:padding="12dp"/>
+</LinearLayout>
